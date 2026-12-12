@@ -1,0 +1,45 @@
+{
+  "name": "dsh-brand-custom",
+  "version": "1.0.1",
+  "description": "Custom sidebar brand for DeepSeek Harness: wordmark-only brand row, plus optional hiding of plugin ad cards and the plugin-info column",
+  "author": "UranusGit",
+  "license": "MIT",
+  "type": "module",
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "plugin",
+    "brand",
+    "decoration"
+  ],
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "docs",
+    "icon.svg"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/UranusGit/dsh-brand-custom.git"
+  },
+  "homepage": "https://github.com/UranusGit/dsh-brand-custom#readme",
+  "bugs": {
+    "url": "https://github.com/UranusGit/dsh-brand-custom/issues"
+  },
+  "dsh": {
+    "bundle": { "patch": "./cordis.patch.yml" },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": ["@deepseek-ai/dsh-client-ui-sidebar"]
+    }
+  }
+}
