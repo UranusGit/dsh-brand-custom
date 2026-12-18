@@ -1,7 +1,7 @@
 {
   "name": "dsh-brand-custom",
-  "version": "1.0.1",
-  "description": "Custom sidebar brand for DeepSeek Harness: wordmark-only brand row, plus optional hiding of plugin ad cards and the plugin-info column",
+  "version": "1.0.2",
+  "description": "Custom sidebar brand for DeepSeek Harness: editable brand row with a config input on the plugin detail page, plus optional hiding of plugin ad cards and the plugin-info column",
   "author": "UranusGit",
   "license": "MIT",
   "type": "module",

@@ -2,5 +2,9 @@
   "meta": {
     "title": "Custom Brand",
     "description": "Replace the sidebar brand row with a text-only wordmark, optionally hiding plugin ad cards and the plugin-info column."
+  },
+  "brandConfig": {
+    "label": "Brand row text",
+    "hint": "Applies live: the sidebar brand row follows as you type, and the value is saved automatically."
   }
 }
